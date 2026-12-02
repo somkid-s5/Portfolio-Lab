@@ -1,8 +1,35 @@
-# Portfolio-Lab
+<div align="center">
+
+# Portfolio Lab — Google Cloud
+
+**20 solution-oriented infrastructure lab guides**
+
+![Portfolio Lab project cover](https://raw.githubusercontent.com/somkid-s5/portfolio-site/07f798eae932ed1cb2163a86c2191651b59287e2/public/work/portfolio-lab.png)
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-20_solution_labs-4285f4?logo=googlecloud)
+![Status](https://img.shields.io/badge/Status-Guide--ready-2563eb)
+
+</div>
+
+## Overview
 
 ห้องทดลองสำหรับออกแบบ สร้าง Deploy ทดสอบ แก้ปัญหา และดูแลระบบบน Cloud พร้อมบันทึกผลเป็น **Portfolio Case Study** ที่ตรวจย้อนกลับได้
 
-## Google Cloud — 20 Solution Labs
+## Features
+
+- 20 solution guides with application and infrastructure materials.
+- Build, deploy, test, operate, troubleshoot, change and cleanup exercises.
+- Expected/Actual/Evidence templates and explicit cloud verification status.
+
+## Visual previews
+
+The following are existing architecture design previews from the individual labs; they illustrate proposed solutions rather than deployed cloud environments.
+
+| Multi-zone web application | Private inventory |
+| :---: | :---: |
+| ![Lab 01 design](GCP/LAB-001-multi-zone-web/assets/diagrams/solution-preview.png) | ![Lab 02 design](GCP/LAB-002-private-inventory/assets/diagrams/solution-preview.png) |
+
+## Getting started — Google Cloud 20 Solution Labs
 
 เริ่มที่ **[GCP Lab Index: คู่มือครบทั้ง 20 เรื่อง](GCP/README.md)** เพื่อเลือก Lab และเข้าถึง README แต่ละเรื่องโดยตรง ไม่ต้องเริ่มจากเอกสารวางแผน
 
