@@ -4,7 +4,7 @@
 
 **20 solution-oriented infrastructure lab guides**
 
-![Portfolio Lab project cover](https://raw.githubusercontent.com/somkid-s5/portfolio-site/07f798eae932ed1cb2163a86c2191651b59287e2/public/work/portfolio-lab.png)
+![Portfolio Lab project cover](assets/readme/cover.png)
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-20_solution_labs-4285f4?logo=googlecloud)
 ![Status](https://img.shields.io/badge/Status-Guide--ready-2563eb)
